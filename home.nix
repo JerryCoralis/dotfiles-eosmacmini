@@ -37,6 +37,19 @@ in
     };
   };
 
-  # The real file stays in the repo; ~/.config/wezterm just points at it.
+  programs.starship = {
+    enable = true;
+    settings = {
+      add_newline = false;
+      format = "$directory$git_branch$git_status$cmd_duration$line_break$character";
+      character = {
+        success_symbol = "[❯](purple)";
+        error_symbol = "[❯](red)";
+      };
+      cmd_duration.format = "[$duration]($style) ";
+    };
+  };
+
+  # Links back to the repo: ~/.config/<app> points at home/.config/<app>
   home.file.".config/wezterm".source = link "home/.config/wezterm";
 }
