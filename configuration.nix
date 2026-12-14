@@ -5,6 +5,7 @@
   nixpkgs.config.allowUnfree = true;
   nixpkgs.hostPlatform = "aarch64-darwin";
   system.primaryUser = user;
+  users.users.${user}.home = "/Users/${user}";
   system.stateVersion = 6;
   system.defaults = {
     NSGlobalDomain = {
