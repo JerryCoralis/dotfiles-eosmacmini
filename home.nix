@@ -53,4 +53,6 @@ in
   # Links back to the repo: ~/.config/<app> points at home/.config/<app>
   home.file.".config/wezterm".source = link "home/.config/wezterm";
   home.file.".config/nvim".source = link "home/.config/nvim";
+  home.file.".config/herdr".source = link "home/.config/herdr";
+  home.file.".claude/settings.json".source = link "home/.claude/settings.json";
 }

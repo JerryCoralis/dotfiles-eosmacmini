@@ -9,3 +9,4 @@ o.smartcase = true             -- case-sensitive if the search has a capital
 o.clipboard = 'unnamedplus'    -- share the macOS clipboard
 o.scrolloff = 16               -- keep 16 lines visible above and below the cursor
 o.undofile = true              -- undo history survives restarts
+o.mouse = ''                   -- no mouse in nvim, so Herdr doesn't swallow Esc

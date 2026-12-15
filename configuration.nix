@@ -39,10 +39,11 @@
     onActivation.cleanup = "zap";   # remove anything not listed here
     onActivation.autoUpdate = true;
     brews = [
-      # command-line tools from Homebrew go here
+      "herdr"
     ];
     casks = [
       "wezterm"
+      "claude-code"
     ];
   };
 }
