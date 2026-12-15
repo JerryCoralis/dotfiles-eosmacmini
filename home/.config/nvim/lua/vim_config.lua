@@ -1,0 +1,11 @@
+local o = vim.opt
+vim.g.mapleader = ' '          -- space is the leader key
+o.expandtab = true             -- spaces, not tabs
+o.shiftwidth = 2               -- 2 spaces per indent level
+o.number = true                -- line number on the cursor line
+o.relativenumber = true        -- relative numbers elsewhere, for fast jumps
+o.ignorecase = true            -- case-insensitive search by default
+o.smartcase = true             -- case-sensitive if the search has a capital
+o.clipboard = 'unnamedplus'    -- share the macOS clipboard
+o.scrolloff = 16               -- keep 16 lines visible above and below the cursor
+o.undofile = true              -- undo history survives restarts
