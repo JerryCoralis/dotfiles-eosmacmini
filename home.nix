@@ -55,4 +55,7 @@ in
   home.file.".config/nvim".source = link "home/.config/nvim";
   home.file.".config/herdr".source = link "home/.config/herdr";
   home.file.".claude/settings.json".source = link "home/.claude/settings.json";
+  home.file.".claude/CLAUDE.md".source = link "home/AGENTS.md";
+  home.file.".codex/AGENTS.md".source = link "home/AGENTS.md";
+  home.file.".config/opencode/AGENTS.md".source = link "home/AGENTS.md";
 }
